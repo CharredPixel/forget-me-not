@@ -1070,6 +1070,73 @@ body.stage-del #listPanel .picked{opacity:.55;text-decoration:line-through}
 .bulkbar .bdrow input{max-width:none}
 body.selecting .scroll#listPanel{padding-bottom:84px}
 @media(max-width:700px){#bulkBar.bulkbar{left:8px;right:8px;width:auto;transform:none;bottom:8px;flex-wrap:wrap}@keyframes bbIn{from{opacity:0}}.bdpop{position:fixed;left:8px;right:8px;bottom:auto;transform:translateY(-100%);width:auto}}
+/* printable page */
+#printView .ppage{color:#111;font:12px/1.45 "Segoe UI",Inter,Arial,sans-serif}
+#printView .ph{display:flex;align-items:center;gap:12px;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:12px}
+#printView .ph svg{width:46px;height:46px;flex:none}
+#printView .ph h1{font-size:20px;margin:0;font-weight:700}
+#printView .psub{margin:2px 0 0;color:#555;font-size:12px}
+#printView .legend{margin-left:auto;display:flex;gap:6px 14px;flex-wrap:wrap;justify-content:flex-end;font-size:11px}
+#printView .legend span{display:inline-flex;align-items:center;gap:5px}
+#printView .pdot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printView .pmh{font-size:16px;font-weight:700;margin:18px 0 4px;padding-bottom:3px;border-bottom:1px solid #999;break-after:avoid}
+#printView .pmh:first-of-type{margin-top:4px}
+#printView .pwk{font-size:11px;font-weight:600;color:#555;text-transform:none;margin:12px 0 4px;break-after:avoid}
+#printView .pwb{font-weight:400;font-style:italic;margin-left:6px}
+#printView .pr2{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px solid #e2e2e2;break-inside:avoid}
+#printView .pwhen b{display:block;font-weight:600}
+#printView .pwhen span{color:#555;font-size:11px}
+#printView .pt{font-size:13px;font-weight:600;line-height:1.3}
+#printView .pr2.exam .pt{color:#a3170f}
+#printView .pr2.done .pt{text-decoration:line-through;color:#777}
+#printView .ptags{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:3px;align-items:center}
+#printView .ptag{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;padding:1px 7px;border:1px solid #ccc;border-radius:999px;color:#333}
+#printView .ptag.k.exam{border-color:#a3170f;color:#a3170f;font-weight:600}
+#printView .ploc{font-size:10.5px;color:#666}
+#printView .pf{margin-top:14px;color:#777;font-size:10px;border-top:1px solid #ccc;padding-top:5px}
+#printView .pcal{break-after:page}
+#printView .pcal:last-child{break-after:auto}
+#printView .pgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid #bbb;border-left:1px solid #bbb}
+#printView .pch{font-size:10px;font-weight:600;text-align:center;padding:3px;border-right:1px solid #bbb;border-bottom:1px solid #bbb;background:#f2f2f2;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printView .pcd{min-height:92px;padding:3px 4px;border-right:1px solid #bbb;border-bottom:1px solid #bbb;font-size:9.5px;line-height:1.25;display:flex;flex-direction:column;gap:2px;break-inside:avoid}
+#printView .pcd.pout{background:#fafafa}
+#printView .pcd.pbk{background:repeating-linear-gradient(135deg,#fff 0 5px,#f0f0f0 5px 10px);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printView .pdn{font-weight:600;font-size:10px;color:#444}
+#printView .pcb{font-style:italic;color:#666;font-size:9px}
+#printView .pce{border-left:3px solid var(--cc);padding-left:3px;overflow-wrap:anywhere;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printView .pce b{font-weight:600}
+#printView .pce.exam{color:#a3170f;font-weight:700}
+#printView .pce.done{text-decoration:line-through;color:#888}
+.prpaper #printView{background:none!important;box-shadow:none!important;padding:0!important;width:auto!important;font:inherit!important}
+.prpaper .ppage{background:#fff;color:#111;width:min(100%,800px);margin:0 auto 18px;padding:36px 40px;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+
+.prseg{margin-left:8px}
+@media(max-width:560px){.prpaper .ppage{padding:14px}#printView .pr2{grid-template-columns:80px minmax(0,1fr)}}
+/* test file pop-up */
+#foldOpts{position:relative}
+#foldOpts>.tfopen{position:absolute;top:8px;right:12px;z-index:1;min-height:34px;padding:4px 14px;border:1.5px solid var(--acc);color:var(--acc);background:var(--card);border-radius:6px;font-weight:600;gap:8px}
+#foldOpts>.tfopen:hover{background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+#foldOpts>summary{padding-right:170px}
+.tfbox{width:min(720px,100%)}
+.tfbox .mhead h2 .note{font-size:14px;font-weight:400}
+.tfbody{overflow:auto;min-height:0}
+.tfbody>.note:first-child{margin-top:0}
+.tfbody .test-btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tfbody .test-btns .cmd{min-height:38px;padding:4px 16px;border:1.5px solid var(--acc);color:var(--acc);background:var(--card);border-radius:6px;font-weight:600;gap:8px}
+.tfbody .test-btns .cmd:hover:not(:disabled){background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.tfbody .test-btns .cmd:disabled{border-color:var(--line);color:var(--mute);font-weight:500;cursor:not-allowed}
+/* test file section: a clear header and real buttons */
+#foldTest{border-color:color-mix(in srgb,var(--acc) 35%,var(--line))}
+#foldTest>summary{background:color-mix(in srgb,var(--acc) 8%,var(--card));border-radius:8px}
+#foldTest[open]>summary{border-radius:8px 8px 0 0;border-bottom:1px solid color-mix(in srgb,var(--acc) 25%,var(--line));margin-bottom:10px}
+#foldTest>summary:hover{background:color-mix(in srgb,var(--acc) 14%,var(--card))}
+#foldTest>summary .sh4{color:var(--ink)}
+#foldTest>summary .rp-x{display:grid!important;place-items:center;width:30px;height:30px;border-radius:50%;color:var(--acc);background:var(--card);border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line))}
+#foldTest>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#foldTest .test-btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#foldTest .test-btns .cmd{min-height:38px;padding:4px 16px;border:1.5px solid var(--acc);color:var(--acc);background:var(--card);border-radius:6px;font-weight:600;gap:8px}
+#foldTest .test-btns .cmd:hover:not(:disabled){background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+#foldTest .test-btns .cmd:disabled{border-color:var(--line);color:var(--mute);font-weight:500;opacity:1;cursor:not-allowed}
 /* Export sections don't fold */
 .exp{grid-template-columns:minmax(0,1fr)!important;max-width:920px}
 .setl-h{display:flex;align-items:center;gap:6px}
@@ -1500,6 +1567,8 @@ body.bdragging,body.bdragging *{cursor:ew-resize!important;user-select:none}
 #buddy[data-act=posy][data-gait=chew] .pr-posy .ph{animation:bdNibble .26s ease-in-out infinite}
 @keyframes bdNibble{0%,100%{transform:translate(36px,26px) scale(1)}50%{transform:translate(36px,27px) scale(.8)}}
 @media(prefers-reduced-motion:reduce){.bd-petal{display:none}}
+/* stay out of the way while a pop-up is open */
+body.m-on #buddy,body.m-on .bd-fx,body.m-on .bd-snack,body.m-on .bd-find{visibility:hidden}
 
 #game{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;background:rgba(0,0,0,.42);padding:16px}
 #game[hidden]{display:none}
@@ -1866,7 +1935,7 @@ body.bdragging,body.bdragging *{cursor:ew-resize!important;user-select:none}
       <div class="srow"><span class="sico" style="--ic:#e8833a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></span><div class="srow-t"><b>Energy</b><span>Playful wanders sooner and runs faster.</span></div><div class="srow-c"><select id="buddyEnergy" aria-label="Capybara energy"><option value="calm">Calm</option><option value="playful">Playful</option></select></div></div>
       <div class="srow"><span class="sico" style="--ic:#2f80ed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3M15 11h.01M17 13h.01"/></svg></span><div class="srow-t"><b>Capybara Dash</b><span>A little riverbank runner for study breaks. Double-click the capybara to play anytime.</span></div><div class="srow-c"><button id="playBtn">Play</button></div></div></div></details>
       <h3 class="shd">Keyboard</h3><div class="sgroup"><div class="srow"><span class="sico" style="--ic:#5b6472"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h10"/></svg></span><div class="srow-t"><b>Keyboard shortcuts</b><span>Press ? anywhere to see them.</span></div><div class="srow-c"><button id="helpBtn">Show</button></div></div></div>
-      <h3 class="shd">About</h3><div class="sgroup"><div class="srow"><span class="sico" style="--ic:#5b6472"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></span><div class="srow-t"><b>Forget Me Not</b><span>Version 2.26.9 (build 20261213). Everything stays in this browser on this device.</span></div></div></div>
+      <h3 class="shd">About</h3><div class="sgroup"><div class="srow"><span class="sico" style="--ic:#5b6472"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></span><div class="srow-t"><b>Forget Me Not</b><span>Version 2.26.13 (build 20261213). Everything stays in this browser on this device.</span></div></div></div>
      </section>
      <section class="ssec" data-sec="reminders">
       <h3 class="shd">Reminder times by category</h3><div class="sgroup"><button class="srow srow-btn" data-sub="assignment"><span class="sico" style="--ic:#5b6472"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM10 12h5M10 16h5"/></svg></span><div class="srow-t"><b>Assignments</b><span id="rsum-assignment"></span></div><div class="srow-c"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div></button><button class="srow srow-btn" data-sub="quiz"><span class="sico" style="--ic:#2f6fde"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M10 10a2 2 0 1 1 3 1.7c-.7.4-1 .8-1 1.6M12 16.5v.01"/></svg></span><div class="srow-t"><b>Quizzes</b><span id="rsum-quiz"></span></div><div class="srow-c"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div></button><button class="srow srow-btn" data-sub="exam"><span class="sico" style="--ic:#c0392b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></span><div class="srow-t"><b>Exams</b><span id="rsum-exam"></span></div><div class="srow-c"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div></button><button class="srow srow-btn" data-sub="presentation"><span class="sico" style="--ic:#a66a00"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H4zM12 15v4M8 21h8"/></svg></span><div class="srow-t"><b>Presentations</b><span id="rsum-presentation"></span></div><div class="srow-c"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></div></button></div>
@@ -1949,7 +2018,8 @@ body.bdragging,body.bdragging *{cursor:ew-resize!important;user-select:none}
  <div class="ndbtns"><button type="button" class="cmd danger" id="pdDel" hidden>Delete preset</button><span class="grow"></span><button type="button" class="cmd" data-pdcancel>Cancel</button><button type="submit" class="pri" id="pdSave">Save preset</button></div>
 </form></div>
 <div id="stDlg" class="mdlg" hidden><div class="ndscrim" data-mclose></div><div class="ndbox mbox" role="dialog" aria-modal="true" aria-labelledby="stepsTitle"><div class="mhead"><h2 id="stepsTitle">Import into Outlook</h2><button type="button" class="ib" data-mclose aria-label="Close" data-tip="Close (Esc)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ol class="steps" id="steps"></ol><div class="ndbtns"><span class="grow"></span><button type="button" class="pri" data-mclose>Got it</button></div></div></div>
-<div id="prDlg" class="mdlg" hidden><div class="ndscrim" data-mclose></div><div class="ndbox mbox prbox" role="dialog" aria-modal="true" aria-labelledby="prTitle"><div class="mhead"><h2 id="prTitle">Print preview</h2><span class="note" id="prSub"></span><button type="button" class="ib" data-mclose aria-label="Close" data-tip="Close (Esc)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="prpaper scroll" id="prPaper" tabindex="0" aria-label="Preview of the printable page"></div><p class="note" id="prNote"></p><div class="ndbtns"><span class="grow"></span><button type="button" class="cmd" data-mclose>Cancel</button><button type="button" class="pri" id="prGo"></button></div></div></div>
+<div id="prDlg" class="mdlg" hidden><div class="ndscrim" data-mclose></div><div class="ndbox mbox prbox" role="dialog" aria-modal="true" aria-labelledby="prTitle"><div class="mhead"><h2 id="prTitle">Print preview</h2><div class="seg prseg" role="radiogroup" aria-label="Layout"><button type="button" role="radio" data-pmode="list">List</button><button type="button" role="radio" data-pmode="cal">Calendar</button></div><span class="note" id="prSub"></span><button type="button" class="ib" data-mclose aria-label="Close" data-tip="Close (Esc)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="prpaper scroll" id="prPaper" tabindex="0" aria-label="Preview of the printable page"></div><p class="note" id="prNote"></p><div class="ndbtns"><span class="grow"></span><button type="button" class="cmd" data-mclose>Cancel</button><button type="button" class="pri" id="prGo"></button></div></div></div>
+<div id="tfDlg" class="mdlg" hidden><div class="ndscrim" data-mclose></div><div class="ndbox mbox tfbox" role="dialog" aria-modal="true" aria-labelledby="tfTitle"><div class="mhead"><h2 id="tfTitle">Try a test file first</h2><button type="button" class="ib" data-mclose aria-label="Close" data-tip="Close (Esc)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="tfbody scroll" id="tfBody"></div><div class="ndbtns"><span class="grow"></span><button type="button" class="cmd" data-mclose>Done</button></div></div></div>
 <div id="toast" role="status"><span id="toastMsg"></span><button id="undoBtn">Undo</button></div>
 
 <script>/**
@@ -3473,8 +3543,16 @@ document.querySelectorAll('[data-app]').forEach(b => b.addEventListener('click',
 $('chgAll').addEventListener('change', () => { state.onlyChanges = false; save(); renderExportInfo(); });
 $('chgOnly').addEventListener('change', () => { state.onlyChanges = true; save(); renderExportInfo(); });
 $('listPanel').addEventListener('toggle', () => { state.listOpen = $('listPanel').open; save(); });
+// the test file lives in a pop-up, opened from the Export options header
+{ const f = $('foldTest'), body = f.querySelector(':scope>.fold-b'), tf = $('testFor');
+  $('tfBody').append(...body.childNodes); $('tfTitle').append(' ', tf); f.hidden = true;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'cmd tfopen'; b.id = 'tfOpen'; b.setAttribute('aria-haspopup', 'dialog');
+  b.innerHTML = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>Try a test file';
+  const opts = $('foldOpts'); opts.insertBefore(b, opts.querySelector(':scope>summary').nextSibling);
+  b.addEventListener('click', () => openM('tfDlg'));
+}
 // the Export sections always stay open: their headings are plain headings now
-['foldOpts', 'foldTest'].forEach(id => { const d = $(id); d.open = true; d.classList.add('nofold'); const sm = d.querySelector(':scope>summary'); sm.tabIndex = -1; sm.addEventListener('click', e => e.preventDefault()); sm.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') e.preventDefault(); }); d.addEventListener('toggle', () => { if (!d.open) d.open = true; }); });
+['foldOpts'].forEach(id => { const d = $(id); d.open = true; d.classList.add('nofold'); const sm = d.querySelector(':scope>summary'); sm.tabIndex = -1; sm.addEventListener('click', e => e.preventDefault()); sm.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') e.preventDefault(); }); d.addEventListener('toggle', () => { if (!d.open) d.open = true; }); });
 $('prefix').addEventListener('change', e => { state.prefix = e.target.checked; save(); });
 $('merge').addEventListener('change', e => { state.merge = e.target.checked; save(); renderList(); });
 ['splitOn', 'splitOff'].forEach(id => $(id).addEventListener('change', e => { state.split = e.target.value === '1'; save(); renderList(); }));
@@ -4277,24 +4355,52 @@ function renderSteps(split) {
 }
 
 // ---------- one-page overview to print ----------
-function overviewHtml() {
-  const items = state.items.filter(i => i.on && i.date && i.title.trim()).sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
-  const cs = courseList();
-  let months = '', cur = '', body = '';
-  const flush = () => { if (cur) months += `<div class="pm"><h2>${esc(cur)}</h2>${body}</div>`; body = ''; };
-  const bks = state.breaks.slice();
-  for (const it of items) {
-    const m = monthName(it.date);
-    if (m !== cur) { flush(); cur = m; }
-    while (bks.length && bks[0].start <= it.date) { const b = bks.shift(); if (monthName(b.start) === m) body += `<div class="pr pbrk"><span>${esc(new Date(+b.start.slice(0, 4), +b.start.slice(5, 7) - 1, +b.start.slice(8, 10)).toLocaleDateString('en-US', {weekday: 'short', day: 'numeric'}))}</span><span></span><span>${esc(b.name)}${b.end && b.end !== b.start ? ' (to ' + esc(new Date(+b.end.slice(0, 4), +b.end.slice(5, 7) - 1, +b.end.slice(8, 10)).toLocaleDateString('en-US', {month: 'short', day: 'numeric'})) + ')' : ''}</span></div>`; }
-    const d = new Date(+it.date.slice(0, 4), +it.date.slice(5, 7) - 1, +it.date.slice(8, 10));
-    const tm = it.time ? ' ' + tm12(it.time) : '';
-    body += `<div class="pr ${it.kind}"><span class="pd">${esc(d.toLocaleDateString('en-US', {weekday: 'short', day: 'numeric'}))}${tm}</span><span class="dot" style="background:${courseColor(it.course) || '#888'}"></span><span${it.done ? ' style="text-decoration:line-through;opacity:.6"' : ''}>${it.done ? '✓ ' : ''}${esc(it.title)}${it.kind !== 'assignment' ? ' · ' + esc(KLABEL[it.kind] || '') : ''}${cs.length > 1 && it.course ? ' <span class="pd">(' + esc(it.course) + ')</span>' : ''}</span></div>`;
+// the printable page: a tidy list grouped by week, or one month grid per page
+const pDate = ds => new Date(+ds.slice(0, 4), +ds.slice(5, 7) - 1, +ds.slice(8, 10));
+function overviewHtml(mode) {
+  const items = state.items.filter(i => i.on && i.date && i.title.trim() && shownIt(i)).sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+  const cs = [...new Set(items.map(i => cname(i.course)))].filter(Boolean);
+  const legend = cs.map(c => `<span><i class="pdot" style="background:${courseColor(c)}"></i>${esc(c)}</span>`).join('');
+  const head = sub => `<div class="ph"><svg viewBox="0 0 200 204"><use href="#capy"/></svg><div><h1>${esc(cs.length === 1 ? cs[0] + ' · ' : '')}Semester at a glance</h1>${sub ? `<p class="psub">${esc(sub)}</p>` : ''}</div><div class="legend">${legend}</div></div>`;
+  const tm = it => it.time ? tm12(it.time).replace(/a$/, ' AM').replace(/p$/, ' PM') : 'All day';
+  const brkOn = ds => state.breaks.find(b => b.start && ds >= b.start && ds <= (b.end || b.start));
+  if (!items.length) return `<div class="ppage">${head('')}<p>Nothing to print yet.</p></div>`;
+  if (mode === 'cal') {
+    const months = [...new Set(items.map(i => i.date.slice(0, 7)))];
+    return months.map((k, mi) => {
+      const [y, m] = k.split('-').map(Number), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
+      let cells = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => `<div class="pch">${d}</div>`).join('');
+      for (let i = 0; i < first; i++) cells += '<div class="pcd pout"></div>';
+      for (let d = 1; d <= n; d++) {
+        const ds = ymd(y, m, d), its = items.filter(i => i.date === ds), bk = brkOn(ds);
+        cells += `<div class="pcd${bk ? ' pbk' : ''}"><span class="pdn">${d}</span>${bk && ds === bk.start ? `<span class="pcb">${esc(bk.name)}</span>` : ''}${its.map(i => `<div class="pce ${i.kind}${i.done ? ' done' : ''}" style="--cc:${courseColor(i.course) || '#888'}">${i.time ? `<b>${esc(tm12(i.time))}</b> ` : ''}${esc(i.title)}</div>`).join('')}</div>`;
+      }
+      const tail = (7 - (first + n) % 7) % 7; for (let i = 0; i < tail; i++) cells += '<div class="pcd pout"></div>';
+      return `<div class="ppage pcal">${head(new Date(y, m - 1, 1).toLocaleDateString('en-US', {month: 'long', year: 'numeric'}) + ` · page ${mi + 1} of ${months.length}`)}<div class="pgrid">${cells}</div><div class="pf">Exams in bold red. Made with Forget Me Not.</div></div>`;
+    }).join('');
   }
-  flush();
-  const legend = cs.map(c => `<span><span class="dot" style="display:inline-block;background:${courseColor(c)}"></span> ${esc(c)}</span>`).join('');
-  return `<div class="ph"><svg viewBox="0 0 200 204"><use href="#capy"/></svg><h1>${esc(cs.length === 1 ? cs[0] + ' · ' : '')}Semester at a glance</h1><div class="legend">${legend}</div></div><div class="cols">${months}</div><div class="pf">Exams in bold. Made with Forget Me Not.</div>`;
+  // list: months, then weeks starting Sunday
+  let html = '', curM = '', curW = '';
+  const wkOf = ds => { const d = pDate(ds); d.setDate(d.getDate() - d.getDay()); return ymd(d.getFullYear(), d.getMonth() + 1, d.getDate()); };
+  for (const it of items) {
+    const m = monthName(it.date), w = wkOf(it.date);
+    if (m !== curM) { html += `${curM ? '</div>' : ''}<h2 class="pmh">${esc(m)}</h2><div class="pmon">`; curM = m; curW = ''; }
+    if (w !== curW) { const wb = brkOn(w) || brkOn(it.date); html += `<h3 class="pwk">Week of ${esc(pDate(w).toLocaleDateString('en-US', {month: 'short', day: 'numeric'}))}${wb ? ` <span class="pwb">${esc(wb.name)}</span>` : ''}</h3>`; curW = w; }
+    const d = pDate(it.date);
+    html += `<div class="pr2 ${it.kind}${it.done ? ' done' : ''}"><div class="pwhen"><b>${esc(d.toLocaleDateString('en-US', {weekday: 'short', month: 'short', day: 'numeric'}))}</b><span>${esc(tm(it))}</span></div><div class="pwhat"><div class="pt">${it.done ? '✓ ' : ''}${esc(it.title)}</div><div class="ptags">${cname(it.course) ? `<span class="ptag" style="--cc:${courseColor(it.course)}"><i class="pdot" style="background:${courseColor(it.course)}"></i>${esc(cname(it.course))}</span>` : ''}<span class="ptag k ${it.kind}">${esc(KLABEL[it.kind] || it.kind)}</span>${it.weight ? `<span class="ptag">${esc(String(it.weight))}% of grade</span>` : ''}${it.loc ? `<span class="ploc">${esc(it.loc)}</span>` : ''}</div></div></div>`;
+  }
+  html += '</div>';
+  return `<div class="ppage plist">${head(`${items.length} items`)}${html}<div class="pf">Made with Forget Me Not.</div></div>`;
 }
+function renderPrint() {
+  const mode = state.printMode === 'cal' ? 'cal' : 'list';
+  $('printView').innerHTML = overviewHtml(mode);
+  $('printView').className = 'pv-' + mode;
+  document.querySelectorAll('[data-pmode]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.pmode === mode)));
+  const pages = $('printView').querySelectorAll('.ppage').length;
+  $('prSub').textContent = mode === 'cal' ? `${pages} month${pages === 1 ? '' : 's'}, one per page` : 'Grouped by week';
+}
+document.querySelectorAll('[data-pmode]').forEach(b => b.addEventListener('click', () => { state.printMode = b.dataset.pmode; save(); renderPrint(); $('prPaper').scrollTop = 0; b.focus(); }));
 // pop-ups on the Export page: the import steps and the print preview
 let mRet = null, mOpen = null;
 function openM(id) { mRet = document.activeElement; mOpen = $(id); mOpen.hidden = false; document.body.classList.add('m-on'); const f = mOpen.querySelector('[data-mclose].ib') || mOpen.querySelector('button'); setTimeout(() => (mOpen.querySelector('.pri') || f).focus(), 0); }
@@ -4310,10 +4416,8 @@ document.querySelectorAll('.mdlg').forEach(d => {
 $('stHelp').addEventListener('click', () => { openM('stDlg'); });
 $('printBtn').addEventListener('click', () => {
   if (!state.items.some(i => i.on && i.date)) { toast('Nothing to print yet', false); return; }
-  $('printView').innerHTML = overviewHtml();
+  renderPrint();
   $('prPaper').appendChild($('printView'));
-  const n = state.items.filter(i => i.on && i.date).length;
-  $('prSub').textContent = `${n} item${n === 1 ? '' : 's'} on one page`;
   $('prGo').textContent = window.claude ? 'Save printable page' : 'Print or save as PDF';
   $('prNote').textContent = window.claude ? 'Printing can’t start from inside Claude, so this saves the page as a file. Open it and it brings up Print, where you can also save as PDF.' : 'In the Print window, pick your printer, or choose “Save as PDF” as the destination.';
   openM('prDlg'); $('prPaper').scrollTop = 0;
@@ -4322,7 +4426,7 @@ $('prGo').addEventListener('click', async () => {
   if (!window.claude) { document.body.appendChild($('printView')); window.print(); $('prPaper').appendChild($('printView')); return; }
   const css = [...document.querySelectorAll('style')].map(x => x.textContent).join('\n');
   const defs = document.getElementById('capy') ? document.getElementById('capy').closest('svg').outerHTML : '';
-  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Semester at a glance</title><style>${css}\nbody{margin:24px}#printView{display:block!important}</style></head><body>${defs}<div id="printView">${$('printView').innerHTML}</div><script>window.onload=()=>setTimeout(()=>print(),300)<\/script></body></html>`;
+  const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Semester at a glance</title><style>${css}\nbody{margin:24px;background:#eee}#printView{display:block!important}</style></head><body>${defs}<div id="printView" class="${$('printView').className}">${$('printView').innerHTML}</div><script>window.onload=()=>setTimeout(()=>print(),300)<\/script></body></html>`;
   const r = await saveOne({fname: 'Semester at a glance.html', text: html});
   if (r === 'ok') { closeM(); toast('Saved “Semester at a glance.html”. Open it and it brings up Print, where you can also save as PDF.', false); }
 });
@@ -5417,7 +5521,7 @@ window.Buddy = (() => {
   }
   async function homeFidget(my) {
     if (my !== token) return;
-    if (mode !== 'home' || moving || landing || el.hidden || document.hidden || !on() || el.dataset.act !== 'sleep' || document.body.classList.contains('set-open') || document.body.classList.contains('is-napping')) return doze(my);
+    if (mode !== 'home' || moving || landing || el.hidden || document.hidden || !on() || el.dataset.act !== 'sleep' || document.body.classList.contains('set-open') || document.body.classList.contains('is-napping') || document.body.classList.contains('m-on')) return doze(my);
     look('front', 'open'); await sleepMs(400); if (my !== token) return;
     if (!await fidget(my)) return;
     look('front', 'closed', 'none', 'still', 'open'); await sleepMs(600); if (my !== token) return;
@@ -5569,7 +5673,7 @@ window.Buddy = (() => {
     return ok();
   }
   async function wander() {
-    if (!on() || rm.matches || document.body.classList.contains('set-open') || document.body.classList.contains('is-napping')) return;
+    if (!on() || rm.matches || document.body.classList.contains('set-open') || document.body.classList.contains('is-napping') || document.body.classList.contains('m-on')) return;
     const my = ++token; hideBelow = null; mode = 'wander'; lastWander = Date.now(); hush(); el.hidden = false;
     const pane = $('work').getBoundingClientRect(), ok = () => my === token;
     look('front', 'open'); await sleepMs(400); if (!ok()) return;
